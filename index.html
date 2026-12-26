@@ -732,7 +732,7 @@ body.bigtext .sp-cell dd b{font-size:25px}
             <button type="button" role="menuitem" data-view="cat:bk_noti"><span class="gdd-ic" data-ic="megaphone"></span><span class="gdd-tx"><b>설명회·특강·시간표·입시정보</b><small>설명회·특강·시간표·학원 소식 14개</small></span></button>
             <button type="button" role="menuitem" data-view="cat:bk_ever"><span class="gdd-ic" data-ic="pin"></span><span class="gdd-tx"><b>상시 정보글 3편</b><small>같은 주소에서 갱신하는 3편</small></span></button>
             <button type="button" role="menuitem" data-view="cat:ts"><span class="gdd-ic" data-ic="blog"></span><span class="gdd-tx"><b>티스토리 카테고리별 글</b><small>baekma.tistory.com 5개</small></span></button>
-            <button type="button" role="menuitem" data-view="cat:ch6"><span class="gdd-ic" data-ic="pen"></span><span class="gdd-tx"><b>6장 실전 원고 4대 축·STEP 1~7</b><small>원고 4대 축 + 7단계 12개</small></span></button>
+            <button type="button" role="menuitem" data-view="cat:ch6"><span class="gdd-ic" data-ic="pen"></span><span class="gdd-tx"><b>6장 실전 원고 4가지 주제·STEP 1~7</b><small>원고 4가지 주제 + 7단계 12개</small></span></button>
           </div>
         </div>
         <div class="gnav-g" data-nav="guide">
@@ -861,8 +861,8 @@ const GROUPS = [
   {id:'bk_sub', sec:'write', sc:false, code:'과목·강사', title:'과목·강사별 글', desc:'실제 myunginbm 과목·강사 폴더입니다. 상단메뉴는 김정연국어 · 영어 · 수학 · 설명회 4개이고, 그 아래 국어·영어·수학·과학탐구·사회탐구·한국사·논술 폴더로 나뉩니다.'},
   {id:'bk_noti', sec:'write', sc:false, code:'설명회·입시', title:'설명회·특강·시간표·입시정보', desc:'실제 myunginbm 「설명회 · 특강/공개강의 · 입시정보 · 시간표 · 학원 소식」 폴더와 편수(12-26 실측)입니다.'},
   {id:'bk_ever', sec:'write', sc:false, code:'상시정보', title:'상시 정보글 3편', desc:'지침서 4.1의 상시 정보글 3편입니다. 새 글이 아니라 같은 주소에서 갱신합니다.'},
-  {id:'ts', sec:'write', sc:false, code:'티스토리', title:'티스토리 카테고리별 글', desc:'baekma.tistory.com의 실제 카테고리 구조입니다. 네이버 블로그와 같은 축(과목·강사 / 우리 학교 / 설명회·특강 / 입시정보 / 시간표)으로 만들어져 있습니다.'},
-  {id:'ch6', sec:'write', sc:true, code:'6장', title:'실전 원고 4대 축 · STEP 1~7', desc:'학교별·과목별·입시정보별·설명회별 원고와 한 편을 처음부터 끝까지 쓰는 7단계입니다.'},
+  {id:'ts', sec:'write', sc:false, code:'티스토리', title:'티스토리 카테고리별 글', desc:'baekma.tistory.com의 실제 카테고리 구조입니다. 네이버 블로그와 같은 주제(과목·강사 / 우리 학교 / 설명회·특강 / 입시정보 / 시간표)로 만들어져 있습니다.'},
+  {id:'ch6', sec:'write', sc:true, code:'6장', title:'실전 원고 4가지 주제 · STEP 1~7', desc:'학교별·과목별·입시정보별·설명회별 원고와 한 편을 처음부터 끝까지 쓰는 7단계입니다.'},
   {id:'ch1', sec:'guide', sc:true, code:'1장', title:'제목과 학교 허브글', desc:'자동완성·연관검색어·지역어·제목 공식·학교 허브글·기존 글 리뉴얼'},
   {id:'ch2', sec:'guide', sc:true, code:'2장', title:'본문 구조 (AI 브리핑·D.I.A.+)', desc:'이미지 속 표를 글자 표로, 질문형 소제목, Q&A, 대체텍스트, 지도·전화'},
   {id:'ch3', sec:'guide', sc:true, code:'3장', title:'발행 리듬과 카테고리', desc:'카테고리 5개 개편·상단메뉴·예약 발행·하루 2편 상한·홍보 비중'},
@@ -944,13 +944,13 @@ const TASKS = [
   {id:'ts_admission', g:'ts', s:'입시정보·수능·논술', name:'티스토리 — 입시정보·2028학년도수능·논술 글 (입시정보 3 · 2027 대입 1 · 2028학년도수능 1 · MI-ON 1 · 논술 2)', dup:'joint'},
   {id:'ts_etc', g:'ts', s:'학원 소식·기타', name:'티스토리 — 학원 소식·기타 (백마명인학원 3 · 기타 1)', dup:'joint'},
 
-  /* ── 6장 실전 원고 4대 축 · STEP 1~7 ── */
+  /* ── 6장 실전 원고 4가지 주제 · STEP 1~7 ── */
   {id:'ch6_axis1', g:'ch6', name:'학교별 원고 — 학교 허브글 + 시험 분석 (백석고 내신 총정리)', dup:'joint', core:true},
   {id:'ch6_axis2', g:'ch6', name:'과목별 원고 — 시험분석 글 (백석고1 2학기 기말 수학 분석 · 문재경T)', dup:'joint', core:true},
   {id:'ch6_axis3', g:'ch6', name:'입시정보별 원고 — 상시 정보글 (통합사회 1·2 차이와 2028 수능)', dup:'joint', core:true},
   {id:'ch6_axis4', g:'ch6', name:'설명회별 원고 — 설명회·공개강의 글 (예비고1 겨울방학 올케어반 4기 모집)', dup:'joint', core:true},
   {id:'ch6_step1', g:'ch6', name:'STEP 1 키워드 찾기 (자동완성 → 유입검색어 → 데이터랩 → 키워드 도구)', dup:'joint'},
-  {id:'ch6_step2', g:'ch6', name:'STEP 2 제목 (축별 제목 공식 + 핵심 숫자·날짜)', dup:'joint'},
+  {id:'ch6_step2', g:'ch6', name:'STEP 2 제목 (주제별 제목 공식 + 핵심 숫자·날짜)', dup:'joint'},
   {id:'ch6_step3', g:'ch6', name:'STEP 3 첫 문단 150자 (인사 없이, 검색어를 주어로, 답을 2~3문장에)', dup:'joint'},
   {id:'ch6_step4', g:'ch6', name:'STEP 4 본문 (3줄 요약 → 질문형 소제목+답 → 글자 표 → Q&A → 대체텍스트)', dup:'joint'},
   {id:'ch6_step5', g:'ch6', name:'STEP 5 태그 8개 안팎·카테고리 선택·대표 이미지 alt', dup:'joint'},
@@ -1305,7 +1305,7 @@ const HOME_TILES = [
   {id:'bk_sch', view:'cat:bk_sch', icon:'school', title:'학교별 내신 13개교', sum:'우리학교 612편 · 학교 폴더별 시험분석 글', base:'13개교'},
   {id:'bk_sub', view:'cat:bk_sub', icon:'book', title:'과목·강사별 글', sum:'국어·영어·수학·탐구·논술·한국사 23개 폴더', base:'23개 폴더'},
   {id:'bk_noti', view:'cat:bk_noti', icon:'megaphone', title:'설명회·입시정보', sum:'설명회·특강·시간표·입시정보·학원 소식', base:'14개 항목'},
-  {id:'ch6', view:'cat:ch6', icon:'pen', title:'6장 실전 원고·STEP', sum:'학교·과목·입시·설명회 4대 축 + STEP 1~7', base:'12개 항목'},
+  {id:'ch6', view:'cat:ch6', icon:'pen', title:'6장 실전 원고·STEP', sum:'학교·과목·입시·설명회 4가지 주제 + STEP 1~7', base:'12개 항목'},
   {id:'ch1', view:'cat:ch1', icon:'clipboard', title:'1~5장·4.7절 실무', sum:'제목·본문·리듬·상시글·측정 66개 항목', base:'66개 항목'},
   {id:'report', view:'report', icon:'alert', title:'빈 구멍·진단 리포트', sum:'빈 구멍·중복 업무·권한 공백 자동 진단', base:'자동 진단'}
 ];
@@ -1908,7 +1908,7 @@ function covHTML(d){
       (g.gaps ? '<span class="cb cb--gap" style="width:' + pct(g.gaps) + '"></span>' : '') +
       '</div></button>';
   }).join('');
-  return '<div class="card" id="sec-cover"><h3 class="sec-h3">영역별 커버리지</h3>' +
+  return '<div class="card" id="sec-cover"><h3 class="sec-h3">영역별 진행 현황</h3>' +
     '<p class="sec-desc">할 일 ' + TASKS.length + '개를 실제 블로그 카테고리와 지침서 영역별로 나눈 현황입니다. 막대의 초록은 담당 있음, 호박색은 2명 이상 겹침, 빨간색은 아무도 안 맡은 빈 구멍입니다. 영역을 누르면 그 카테고리의 할 일이 열립니다.</p>' +
     '<div class="cov-list">' + rows + '</div>' +
     '<div class="legend"><span class="lg lg--ok">담당 있음</span><span class="lg lg--dup">2명 이상 겹침</span><span class="lg lg--gap">빈 구멍 (0명)</span></div></div>';
